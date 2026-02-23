@@ -1,3 +1,5 @@
+﻿# Snapshots
+
 Snapshots capture the state of a project at a point in time. They can be created
 manually or as part of backups.
 

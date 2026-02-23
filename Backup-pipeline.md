@@ -1,3 +1,4 @@
+# Backup pipeline
 
 This page explains the internal phases so you can interpret progress and logs.
 
@@ -21,6 +22,6 @@ This page explains the internal phases so you can interpret progress and logs.
 - Logs results for troubleshooting.
 
 ## How to read logs
-- Look for ï¿½Preparing destinationï¿½, ï¿½Copyingï¿½, and ï¿½Verificationï¿½ entries.
+- Look for “Preparing destination”, “Copying”, and “Verification” entries.
 - For network shares, additional lines identify mount resolution and path selection.
 

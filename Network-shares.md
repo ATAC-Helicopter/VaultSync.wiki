@@ -1,3 +1,5 @@
+# Network shares
+
 VaultSync supports NAS, SMB, and other network targets. This page covers performance,
 authentication, and reliability tips.
 

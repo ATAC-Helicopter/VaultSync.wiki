@@ -1,3 +1,5 @@
+# FAQ
+
 ## Does VaultSync support multiple destinations?
 Yes. Enable advanced destinations in Settings > Backups.
 

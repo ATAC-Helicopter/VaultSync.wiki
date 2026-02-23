@@ -1,3 +1,5 @@
+# Reporting bugs
+
 Thanks for helping improve VaultSync. Good bug reports make fixes faster.
 
 ## Before you file

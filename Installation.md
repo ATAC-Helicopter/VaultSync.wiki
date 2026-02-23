@@ -1,3 +1,5 @@
+# Installation
+
 VaultSync is distributed via platform installers and patch updates.
 
 ## Requirements

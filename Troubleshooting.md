@@ -1,3 +1,5 @@
+﻿# Troubleshooting
+
 ## Backup is slow
 - Use a local disk or SSD when possible.
 - Avoid running backups during heavy network use.

@@ -1,3 +1,5 @@
+# Destinations
+
 VaultSync supports two modes:
 - Simple mode: a single backup root path.
 - Advanced mode: multiple destinations with per-destination settings.

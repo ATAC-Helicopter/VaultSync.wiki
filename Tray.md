@@ -1,3 +1,5 @@
+# Tray menu
+
 The tray menu mirrors key actions and status from the app.
 
 ## Sections

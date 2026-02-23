@@ -1,3 +1,5 @@
+# Quick start
+
 This guide gets you to a verified backup quickly.
 
 ## 1) Add a project
@@ -21,5 +23,5 @@ This guide gets you to a verified backup quickly.
 ## Tips
 - Use a local SSD for fastest backups.
 - For NAS or SMB, see `Network-Shares.md` for performance tips.
-- If you change destinations, use ï¿½Check drive healthï¿½ in the tray menu.
+- If you change destinations, use “Check drive health” in the tray menu.
 
