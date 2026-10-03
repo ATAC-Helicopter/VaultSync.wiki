@@ -1,9 +1,11 @@
-# Development CLI workflows (1.9)
+# Development CLI workflows (1.9.5)
 
-These commands require a **1.9 development CLI**. Current stable is **1.8.9**;
+The full-roadmap alignment moved this command cohort out of 1.9.0.
+
+These commands require a **release/1.9.5 development CLI**. Current stable is **1.8.9**;
 the examples are not a promise that the stable executable has these routes or
 JSON contracts. Use an explicit test database and disposable source/destination
-folders when trying a development build. See [development status](Development-Status).
+folders when trying a development build. See [development status](Development-Status.md).
 
 ## Choose the right operation
 
@@ -77,8 +79,8 @@ does not authorize removal: unattended `projects remove` requires `--yes`.
 Read the exact command contract before assigning exit meanings across workflows;
 bulk incomplete results differ from single-operation results.
 
-See the [handbook](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-watch-preview/docs/CLI.md), [task guides](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-watch-preview/docs/CLI_TASK_GUIDES.md),
-[output contract](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-watch-preview/docs/CLI_OUTPUT.md), [command reference](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-watch-preview/docs/CLI_COMMAND_REFERENCE.md),
-and [audit/migration decisions](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-watch-preview/docs/CLI_REWORK.md). `vaultsync docs --task` prints
+See the [handbook](../CLI.md), [task guides](../CLI_TASK_GUIDES.md),
+[output contract](../CLI_OUTPUT.md), [command reference](../CLI_COMMAND_REFERENCE.md),
+and [audit/migration decisions](../CLI_REWORK.md). `vaultsync docs --task` prints
 the bundled guides offline; `vaultsync completion bash|zsh|powershell` prints
 generated shell completion. Supported-platform completion qualification remains open.
