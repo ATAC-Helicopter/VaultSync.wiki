@@ -29,6 +29,11 @@
   - Update flow: [Updates](Updates)
   - Troubleshooting: [Troubleshooting](Troubleshooting)
 
+- Recovery Horizon development (1.9)
+  - [Development status and PR stack](Development-Status)
+  - [Development CLI workflows](CLI-Development)
+  - [Delivery Project](https://github.com/users/ATAC-Helicopter/projects/7)
+
 - Support
   - [Troubleshooting](Troubleshooting)
   - [FAQ](FAQ)

@@ -1,5 +1,12 @@
 # Updates
 
+The current published stable release is **1.8.9**, released September 16, 2026.
+The **1.9** branch and its CLI commands are development work, not an available
+stable update. Follow [development status](Development-Status) for the PR stack
+and qualification gates. Upgrade qualification from an installed 1.8.9 to 1.9
+is still pending. The planned FG Labs owner compatibility has not authorized a
+repository transfer; official stable downloads remain in this repository.
+
 VaultSync supports two Windows update models:
 - Direct builds use GitHub patch and installer updates.
 - Microsoft Store builds use Store-managed updates.
@@ -54,7 +61,12 @@ Switch channels in Settings > Advanced.
   canonical `VaultSync.app` and an Applications shortcut.
 - Linux: `.AppImage`, `.deb`, or `.tar.gz` assets, depending on architecture and distribution.
 - Debian-package installation waits for administrator authentication and the
-  package result; cancelling the password prompt keeps VaultSync open.
+  package result; cancelling the password prompt keeps VaultSync open. After a
+  successful package install, VaultSync schedules the installed app to start
+  only after the old process exits, so the single-instance guard cannot swallow
+  the relaunch.
+- AppImage updates are launched through the same deferred handoff instead of
+  starting the downloaded AppImage while the old app instance is still running.
 - Windows Store: packaged Microsoft Store build when published.
 
 ## Safe update expectation
