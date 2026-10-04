@@ -87,3 +87,20 @@ all their commits. The protected refs were not rewritten. For current heads,
 PRs, qualification limits and archived evidence, use the
 [canonical family map](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/RELEASE_FAMILY_1.9.md)
 and [October 4 ledger](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/release-evidence/1.9-work-2026-10-04.md).
+
+## Imaging engine/support proposal — VS-1918
+
+[ADR 001](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/adr/001-imaging-engine-1.9.md)
+compares the engine options and proposes an isolated internal raw/offline worker.
+The [qualification plan](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/release/disk-support-1.9.0.json)
+has four candidate GPT/UEFI ext4/NTFS sector profiles and zero qualified profiles.
+Engine selection, initial platform scope and joint architecture approval remain
+open. No imaging engine, elevation, raw-device operation or boot medium was added.
+
+The read-only plan checker enforces retained approval and a complete measured
+capture/validate/boot/restore/validate loop with bound identities, required stage
+checks, UTC chronology and artifact hashes. It does not authenticate a producer
+or prove hardware execution. The stable support gate intentionally fails with
+zero qualified cases. 122 Python tests and Rider Contracts pass locally at
+47589a2a; current-head remote CI and physical recovery qualification are separate.
+VS-1918/#575 is In progress with original dates and open acceptance.
