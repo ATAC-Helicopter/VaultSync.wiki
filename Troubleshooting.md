@@ -60,3 +60,19 @@ actions in one place.
 - Use **Open folder** in the report preview and attach the displayed `.txt` file manually.
 - On macOS, allow VaultSync to control Mail if you want automatic draft attachment.
 - You can copy or delete the report without opening an email draft.
+
+## Linux process exists but no window appears
+
+Check whether VaultSync actually presents an interactive desktop window; a
+running process alone is insufficient. Preserve the latest local startup log
+from `~/.local/share/VaultSync/diagnostics/` when reporting the problem.
+
+[BUG-19012](https://github.com/ATAC-Helicopter/VaultSync/issues/751) tracks one
+1.8.9 login-started process blocked before desktop initialization. After a host
+font configuration correction, that existing process can remain stuck; closing
+only VaultSync and launching it again is a diagnostic step. The same installed
+version subsequently passed initialization in the investigated case. A durable
+product fix and affected-desktop visibility are still under investigation.
+Do not delete application data or replace unrelated system configuration to
+work around this report. Include the actual desktop result and environment in
+the issue; startup logs alone do not establish success.

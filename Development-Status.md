@@ -34,8 +34,8 @@ were invented; the existing family horizon remains planning context.
 ## Consolidated release PRs and qualification
 
 There is one open draft PR per release: 1.9.0 #736, 1.9.1 #746,
-1.9.2 #738, 1.9.3 #739, 1.9.4 #740, 1.9.5 #747, 1.9.6 #742,
-1.9.7 #743 and 1.9.8 #744. Duplicate preparation/fix PRs are closed as
+1.9.2 #752, 1.9.3 #753, 1.9.4 #754, 1.9.5 #747, 1.9.6 #755,
+1.9.7 #756 and 1.9.8 #757. Duplicate preparation/fix PRs are closed as
 superseded; source branches and commits are preserved. All release PRs remain
 draft and none is enabled for automatic merge.
 
@@ -64,3 +64,26 @@ All work intended to ship with 1.9.0 is added there. AGENTS.md, CONTRIBUTING.md
 and the release contract record this context. The protected release/1.9.0 ref
 retains older history and must not be mistaken for the assembled working tree.
 Later-release implementation stays in its owning preparation branch and PR.
+
+## October 4 protocol and architecture progress
+
+All 44 historical release sections and own development notes now follow
+[Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) with standard
+categories, ISO dates, version links and a maximum of 22 words per entry.
+Original details and unshipped inherited development records remain archived.
+Contract checks and 113 Python tests pass in all nine preparation copies;
+1.9.0 additionally passes the warning-free Release build and 937 .NET tests
+through shared Rider checks. Earlier suite counts above are historical.
+
+VS-1917 image-format and VS-1919 identity/evidence contracts have review drafts;
+serialization, fixtures, engine/support decisions and joint approval remain
+open. Disk capture, independent boot and disk restore are unimplemented.
+BUG-19012/#751 records the installed Linux font-manager startup block. Relaunch
+passes initialization, but desktop visibility and durable remediation remain
+unqualified. No release has been merged or published.
+
+Six older protected-head drafts were superseded by preparation drafts retaining
+all their commits. The protected refs were not rewritten. For current heads,
+PRs, qualification limits and archived evidence, use the
+[canonical family map](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/RELEASE_FAMILY_1.9.md)
+and [October 4 ledger](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/release-evidence/1.9-work-2026-10-04.md).
