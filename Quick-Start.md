@@ -1,7 +1,7 @@
 # Quick start
 
 This guide gets you from installation to a proven restore point. For a tour of
-every page, see [Guided tour](Guided-Tour).
+every page, see [Guided tour](https://github.com/ATAC-Helicopter/VaultSync/wiki/Guided-Tour).
 
 ![VaultSync onboarding while the Settings page remains interactive](https://raw.githubusercontent.com/ATAC-Helicopter/VaultSync/Stable/docs/images/tour/onboarding-click-through.png)
 
@@ -48,11 +48,17 @@ every page, see [Guided tour](Guided-Tour).
 
 ![Recovery drill evidence for a tested restore point](https://raw.githubusercontent.com/ATAC-Helicopter/VaultSync/Stable/docs/images/Recovery_Drill.png)
 
+## Verify with a safe practice run
+
+If this is your first backup, use the [Recovery Lab v1](https://github.com/ATAC-Helicopter/VaultSync/wiki/Recovery-Lab) with disposable text files. It separates a read-only drill from a real restore to an independent target; do **not** restore into a real project to practice.
+
+For questions, bug reports and private help, see [Community and Support](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/docs/COMMUNITY.md). Discord is optional.
+
 ## Tips
 
 - Use a local SSD for fastest backups.
-- For NAS or SMB, see [Network shares](Network-Shares).
+- For NAS or SMB, see [Network shares](https://github.com/ATAC-Helicopter/VaultSync/wiki/Network-Shares).
 - If you change paths, credentials, encryption, or mount options, test the
   destination again and rerun affected Recovery drills.
-- See [Settings reference](Settings-Reference) before enabling performance
+- See [Settings reference](https://github.com/ATAC-Helicopter/VaultSync/wiki/Settings-Reference) before enabling performance
   shortcuts such as aggressive scan cache or parallel archive uploads.

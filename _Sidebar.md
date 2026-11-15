@@ -1,52 +1,47 @@
 # VaultSync Wiki
 
-- [Home](Home.md)
+- [Home](https://github.com/ATAC-Helicopter/VaultSync/wiki/Home)
 
 - Getting Started
-  - [Installation](Installation.md)
-  - [Quick start](Quick-Start.md)
-  - [Guided app tour](Guided-Tour.md)
-  - [Configuration](Configuration.md)
-  - [Settings reference](Settings-Reference.md)
+  - [Installation](https://github.com/ATAC-Helicopter/VaultSync/wiki/Installation)
+  - [Quick Start](https://github.com/ATAC-Helicopter/VaultSync/wiki/Quick-Start)
+  - [Guided Tour](https://github.com/ATAC-Helicopter/VaultSync/wiki/Guided-Tour)
+  - [Recovery Lab](https://github.com/ATAC-Helicopter/VaultSync/wiki/Recovery-Lab)
+  - [Configuration](https://github.com/ATAC-Helicopter/VaultSync/wiki/Configuration)
+  - [Settings Reference](https://github.com/ATAC-Helicopter/VaultSync/wiki/Settings-Reference)
 
 - Backups and Storage
-  - [Backups overview](Backups.md)
-  - [Backup pipeline](Backup-Pipeline.md)
-  - [Backup encryption](Encryption.md)
-  - [Destinations](Destinations.md)
-  - [Metadata sync](Metadata-Sync.md)
-  - [Network shares](Network-Shares.md)
-  - [Snapshots](Snapshots.md)
-  - [Recovery](Recovery.md)
-  - [Tray menu](Tray.md)
+  - [Backups Overview](https://github.com/ATAC-Helicopter/VaultSync/wiki/Backups)
+  - [Backup Pipeline](https://github.com/ATAC-Helicopter/VaultSync/wiki/Backup-Pipeline)
+  - [Destinations](https://github.com/ATAC-Helicopter/VaultSync/wiki/Destinations)
+  - [Network Shares and NAS](https://github.com/ATAC-Helicopter/VaultSync/wiki/Network-Shares)
+  - [Encryption](https://github.com/ATAC-Helicopter/VaultSync/wiki/Encryption)
+  - [Snapshots](https://github.com/ATAC-Helicopter/VaultSync/wiki/Snapshots)
+  - [Metadata Synchronization](https://github.com/ATAC-Helicopter/VaultSync/wiki/Metadata-Sync)
+  - [Tray Menu](https://github.com/ATAC-Helicopter/VaultSync/wiki/Tray)
+
+- Verification and Recovery
+  - [Recovery Guide](https://github.com/ATAC-Helicopter/VaultSync/wiki/Recovery)
+  - [Safe Test Restore](https://github.com/ATAC-Helicopter/VaultSync/wiki/Recovery-Lab)
+  - [Snapshot Comparison](https://github.com/ATAC-Helicopter/VaultSync/wiki/Snapshots)
 
 - Updates
-  - [Updates](Updates.md)
+  - [Installation and Packages](https://github.com/ATAC-Helicopter/VaultSync/wiki/Installation)
+  - [Updates and Release Channels](https://github.com/ATAC-Helicopter/VaultSync/wiki/Updates)
+  - [Official Releases](https://github.com/ATAC-Helicopter/VaultSync/releases/latest)
 
-- Chronicle (1.8)
-  - History and comparison: [Snapshots](Snapshots.md)
-  - Recovery readiness: [Recovery](Recovery.md)
-  - Update flow: [Updates](Updates.md)
-  - Troubleshooting: [Troubleshooting](Troubleshooting.md)
+- Community and Support
+  - [Community and Discord](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/docs/COMMUNITY.md)
+  - [Troubleshooting](https://github.com/ATAC-Helicopter/VaultSync/wiki/Troubleshooting)
+  - [FAQ](https://github.com/ATAC-Helicopter/VaultSync/wiki/FAQ)
+  - [Reporting Bugs](https://github.com/ATAC-Helicopter/VaultSync/wiki/Reporting-Bugs)
+  - [GitHub Issues](https://github.com/ATAC-Helicopter/VaultSync/issues/new/choose)
+  - [Reddit](https://www.reddit.com/r/VaultSync/)
 
-- Recovery Horizon development (1.9)
-  - [Development status and PR stack](Development-Status.md)
-  - [Development CLI workflows](CLI-Development.md)
-  - [Delivery Project](https://github.com/users/ATAC-Helicopter/projects/7)
-
-- Support
-  - [Troubleshooting](Troubleshooting.md)
-  - [FAQ](FAQ.md)
-  - [Reporting bugs](Reporting-Bugs.md)
-
-- Repository Docs
-  - [Docs index](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/README.md)
-  - [Documentation](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/DOCUMENTATION.md)
-  - [Microsoft Store](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/MICROSOFT_STORE.md)
-  - [Store submission checklist](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/docs/MICROSOFT_STORE_SUBMISSION_CHECKLIST.md)
-  - [Roadmap](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/ROADMAP.md)
-  - [Changelog](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/CHANGELOG.md)
-  - [Contributing](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/CONTRIBUTING.md)
-  - [Security](https://github.com/ATAC-Helicopter/VaultSync/blob/work/1.9-roadmap-realignment/SECURITY.md)
-
-- [Complete Recovery Horizon release plan](Release-Plan.md): CLI ownership and immutable BSC ID crosswalk.
+- Project
+  - [Documentation Hub](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/DOCUMENTATION.md)
+  - [Roadmap](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/ROADMAP.md)
+  - [Changelog](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/CHANGELOG.md)
+  - [Contributing](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/CONTRIBUTING.md)
+  - [Security](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/SECURITY.md)
+  - [Microsoft Store](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/docs/MICROSOFT_STORE.md)

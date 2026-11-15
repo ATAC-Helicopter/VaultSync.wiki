@@ -134,7 +134,7 @@ not change or delete any configuration.
 ![The top of Settings](https://raw.githubusercontent.com/ATAC-Helicopter/VaultSync/Stable/docs/images/tour/settings.png)
 
 Settings are intentionally presented as one scrollable page. The complete
-control-by-control explanation is in [Settings reference](Settings-Reference).
+control-by-control explanation is in [Settings reference](https://github.com/ATAC-Helicopter/VaultSync/wiki/Settings-Reference).
 
 ### General, scheduling, and transfer
 
@@ -170,8 +170,8 @@ and encryption-password removal each show their exact effect before execution.
 ### Themes
 
 <p align="center">
-  <img width="49%" alt="Dark theme gallery" src="../images/Theme_Gallery_Dark.png" />
-  <img width="49%" alt="Light theme gallery" src="../images/Theme_Gallery_Light.png" />
+  <img width="49%" alt="Dark theme gallery" src="https://raw.githubusercontent.com/ATAC-Helicopter/VaultSync/Stable/docs/images/Theme_Gallery_Dark.png" />
+  <img width="49%" alt="Light theme gallery" src="https://raw.githubusercontent.com/ATAC-Helicopter/VaultSync/Stable/docs/images/Theme_Gallery_Light.png" />
 </p>
 
 ## Tray, mini widget, and notifications

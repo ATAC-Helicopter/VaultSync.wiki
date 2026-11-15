@@ -1,7 +1,7 @@
 # Configuration
 
 This page explains how to choose a configuration. For the exhaustive
-control-by-control list, see [Settings reference](Settings-Reference).
+control-by-control list, see [Settings reference](https://github.com/ATAC-Helicopter/VaultSync/wiki/Settings-Reference).
 
 ![VaultSync Settings](https://raw.githubusercontent.com/ATAC-Helicopter/VaultSync/Stable/docs/images/tour/settings.png)
 

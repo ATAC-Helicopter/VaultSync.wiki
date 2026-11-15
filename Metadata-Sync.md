@@ -90,6 +90,6 @@ The writer and merge threat model is in
 ## Related docs
 - [Help](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/docs/HELP.md)
 - [Documentation hub](https://github.com/ATAC-Helicopter/VaultSync/blob/Stable/DOCUMENTATION.md)
-- [Backups overview](Backups)
-- [Destinations](Destinations)
-- [Troubleshooting](Troubleshooting)
+- [Backups overview](https://github.com/ATAC-Helicopter/VaultSync/wiki/Backups)
+- [Destinations](https://github.com/ATAC-Helicopter/VaultSync/wiki/Destinations)
+- [Troubleshooting](https://github.com/ATAC-Helicopter/VaultSync/wiki/Troubleshooting)

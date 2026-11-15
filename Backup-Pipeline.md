@@ -23,7 +23,7 @@ For encrypted archive mode:
 3. It uploads only `data.vse` to the destination.
 4. It copies the non-secret crypto descriptor and cleans the local temporary workspace.
 
-See [Backup encryption](Encryption) for setup, password storage, opening, restore, and format details.
+See [Backup encryption](https://github.com/ATAC-Helicopter/VaultSync/wiki/Encryption) for setup, password storage, opening, restore, and format details.
 
 ## 3) Verification and hashing
 - Hashing ensures data integrity and supports snapshot comparisons.

@@ -50,7 +50,7 @@ saved automatically unless an action opens a confirmation or file picker.
 | Lock opened encrypted backups now | Removes temporary decrypted open workspaces immediately. |
 
 VaultSync cannot recover a forgotten encryption password. Read
-[Backup encryption](Encryption) before enabling encryption.
+[Backup encryption](https://github.com/ATAC-Helicopter/VaultSync/wiki/Encryption) before enabling encryption.
 
 ## Backup format, performance, and safety
 
